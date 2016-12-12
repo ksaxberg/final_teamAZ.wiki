@@ -5,6 +5,9 @@ Readily available historical climate data and models of future climate scenarios
 ![](https://raw.githubusercontent.com/ksaxberg/final_teamAZ/master/DEET_Workflow.png)
 
 ##Data Location
+Unprocessed and Processed Data:
+
+TeamArizona(Trenta Master) Chameleon instance, IP: 129.114.32.112
 
 
 ##Results
