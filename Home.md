@@ -1,1 +1,1 @@
-Welcome to the final_teamAZ wiki!
+Welcome to Team DEET's Final Project Wiki!
