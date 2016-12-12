@@ -35,3 +35,5 @@
 **Scale-up model leaders**: Kyle, Pej
 
 **Visualization leader**: Adele
+
+**Team coordination**: Alison, Resha
