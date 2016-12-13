@@ -11,5 +11,8 @@ TeamArizona(Trenta Master) Chameleon instance, IP: 129.114.32.112
 
 
 ##Results
-[link to video(s)]
+Here is the video visualizing mosquito abundance across Arizona (RCP 4.5)
+https://www.youtube.com/watch?v=OK-EvmFFvtY&feature=youtu.be
+
+RCP 4.5 and 8.5 FL, and RCP 8.5 AZ data expected to finish running through the model on 12/13/2016 evening
 
