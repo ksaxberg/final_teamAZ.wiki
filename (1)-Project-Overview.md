@@ -18,6 +18,8 @@ RCP 4.5 and 8.5 FL, and RCP 8.5 AZ data expected to finish running through the m
 
 ##Contents of GitHub Repo
 **DataCollection**: List of latitude/longitude coordinates for every state, scripts to curl climate data, mask data to include only developed areas, reformat data to csv for MoLS
-ScaleUp: Includes scripts to run model via makeflow and workqueue
-Visualization: Includes monthly averaging and scripts to format csv files for QGIS. This directory also includes shapefiles for each state's boundaries
+
+**ScaleUp**: Includes scripts to run model via makeflow and workqueue
+
+**Visualization**: Includes monthly averaging and scripts to format csv files for QGIS. This directory also includes shapefiles for each state's boundaries
 
